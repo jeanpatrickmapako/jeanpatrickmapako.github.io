@@ -8,7 +8,6 @@
         <title>Jean patrick Mapako - Portfolio & CV</title>
         <link rel="icon" type="image/x-icon" href="favicon.ico" />
         <!-- Font Awesome icons (free version)-->
-        
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="styles.css" rel="stylesheet" />
     </head>
@@ -107,15 +106,11 @@
 
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-4">
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-4">
-    <div class="flex-grow-1">
-        <h4 class="mb-0">Projet SAÉ1.03 — Découvrir un dispositif de transmission</h4>
-        <div class="subheading mb-2">IUT de Béthune (BUT R&amp;T)</div>
-        <p>Modélisation, simulation et analyse des signaux sur différents supports de transmission à l'aide des logiciels LTspice et Simulink (MATLAB).</p>
-    </div>
-    <div class="flex-shrink-0"><span class="text-primary">2026</span></div>
-</div>
-
-    
+                
+            <div class="mb-5">
+    <h4 class="text-primary">SAÉ1.03 — Découvrir un dispositif de transmission (LTspice &amp; Simulink)</h4>
+    <p><strong>Compétence associée :</strong> Connecter les entreprises et les usagers (AC12.01, AC12.02, AC12.03).</p>
+    <p><strong>Analyse réalisée :</strong> Modélisation et simulation d'une chaîne de transmission afin d'observer la propagation, l'atténuation et la déformation du signal sur un support physique.</p>
 
                     <!-- Tu peux dupliquer ce bloc div si tu as eu un job d'été, un stage ou du bénévolat -->
             
@@ -151,32 +146,64 @@
                         <a class="btn btn-outline-primary btn-sm" href="#projets">Voir la trace / capture commentée</a>
                     </div>
             
+                    
                     <!-- COMPÉTENCE 2 : CONNECTER -->
-                    <div class="mb-5">
-                        <h3 class="mb-1 text-primary">2. Connecter les entreprises et les usagers</h3>
-                        <div class="subheading mb-2">Apprentissages critiques visés :</div>
-                        <ul>
-                            <li><strong>AC12.01 :</strong> Mesurer, analyser et commenter les signaux.</li>
-                            <li><strong>AC12.02 :</strong> Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement.</li>
-                            <li><strong>AC12.03 :</strong> Déployer des supports de transmission (câblage cuivre, fibre optique, Wi-Fi).</li>
-                        </ul>
-                        <p><strong>Trace SAÉ (ex: SAE1.03 - Découvrir un dispositif de transmission) :</strong> [Décris ici ta trace : ex. Mesure d'atténuation sur câble coaxial/fibre optique à l'oscilloscope ou réflectomètre et analyse des résultats].</p>
-                        <a class="btn btn-outline-primary btn-sm" href="#projets">Voir la trace / capture commentée</a>
-                    </div>
+<div class="mb-5">
+    <h3 class="mb-1 text-primary">2. Connecter les entreprises et les usagers</h3>
+    <div class="subheading mb-2">Apprentissages critiques visés :</div>
+    <ul>
+        <li><strong>AC12.01 :</strong> Mesurer, analyser et commenter les signaux.</li>
+        <li><strong>AC12.02 :</strong> Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement.</li>
+        <li><strong>AC12.03 :</strong> Déployer des supports de transmission (câblage cuivre, fibre optique, Wi-Fi).</li>
+    </ul>
+    <p><strong>Trace SAÉ (SAÉ1.03 — Découvrir un dispositif de transmission) :</strong> Modélisation et simulation d'une chaîne de transmission sous <strong>LTspice</strong> et <strong>Simulink</strong> afin d'observer la propagation, l'atténuation et la déformation du signal sur un support physique.</p>
+
+  <div class="row mt-3">
+    <div class="col-md-4 mb-3">
+        <img src="SAE_Support_de_transmission1.png" alt="Modèle électrique d'un support de transmission sous LTspice" class="img-fluid rounded border">
+        <p class="small text-muted mt-1"><em>Figure 1 : Schéma équivalent d'une ligne de transmission (cellule RLC) modélisée sous LTspice en régime transitoire.</em></p>
+    </div>
+    <div class="col-md-4 mb-3">
+        <img src="SAE_Support_de_transmission2.png" alt="Analyse fréquentielle AC sous LTspice" class="img-fluid rounded border">
+        <p class="small text-muted mt-1"><em>Figure 2 : Analyse fréquentielle (AC Analysis) sous LTspice mettant en évidence un pic de résonance à 3 MHz sans impédance caractéristique.</em></p>
+    </div>
+    <div class="col-md-4 mb-3">
+        <img src="SAE_suuport_de_transmission3.png" alt="Simulation d'un signal sinusoïdal sous Simulink" class="img-fluid rounded border">
+        <p class="small text-muted mt-1"><em>Figure 3 : Simulation sous Simulink-MATLAB d'un signal sinusoïdal à 50 Hz (314 rad/s) avec un gain de 4 sur l'oscilloscope.</em></p>
+    </div>
+</div>
+
+
+
             
                     <!-- COMPÉTENCE 3 : PROGRAMMER -->
-                    <div class="mb-0">
-                        <h3 class="mb-1 text-primary">3. Créer des outils et applications informatiques pour les R&T</h3>
-                        <div class="subheading mb-2">Apprentissages critiques visés :</div>
-                        <ul>
-                            <li><strong>AC13.01 :</strong> Utiliser un système informatique et ses outils (Linux, ligne de commande, Git).</li>
-                            <li><strong>AC13.02 :</strong> Lire, exécuter, corriger et modifier un programme (Python, Bash).</li>
-                            <li><strong>AC13.04 :</strong> Connaître l'architecture et les technologies d'un site Web (HTML5, CSS3, Bootstrap).</li>
-                        </ul>
-                        <p><strong>Trace SAÉ (SAE1.04 - Se présenter sur Internet) :</strong> Développement et mise en ligne de ce portfolio personnel responsive en HTML/CSS/Bootstrap hébergé sur GitHub Pages.</p>
-                        <a class="btn btn-outline-primary btn-sm" href="#accueil">Voir la trace (ce site web)</a>
-                    </div>
-                </div>
+                    <!-- COMPÉTENCE 3 : PROGRAMMER -->
+<div class="mb-0">
+    <h3 class="mb-1 text-primary">3. Créer des outils et applications informatiques pour les R&amp;T</h3>
+    <div class="subheading mb-2">Apprentissages critiques visés :</div>
+    <ul>
+        <li><strong>AC13.01 :</strong> Utiliser un système informatique et ses outils (environnement de développement, gestion de versions avec Git).</li>
+        <li><strong>AC13.02 :</strong> Lire, exécuter, corriger et modifier un programme (JavaScript pour la navigation dynamique).</li>
+        <li><strong>AC13.04 :</strong> Connaître l'architecture et les technologies d'un site Web (HTML5, CSS3, framework Bootstrap).</li>
+    </ul>
+    <p><strong>Trace SAÉ (SAÉ1.04 — Se présenter sur Internet) :</strong> Conception, personnalisation et mise en ligne d'un portfolio web responsive en HTML5, CSS3 et JavaScript, hébergé via GitHub Pages.</p>
+
+    <div class="row mt-3">
+        <div class="col-md-4 mb-3">
+            <img src="SAE_Se_Préseter1.png" alt="Structure HTML du site dans VS Code" class="img-fluid rounded border">
+            <p class="small text-muted mt-1"><em>Figure 1 : Structuration du code HTML5 et adaptation du menu Bootstrap sous Visual Studio Code.</em></p>
+        </div>
+        <div class="col-md-4 mb-3">
+            <img src="SAE_Se_Présenter2.png" alt="Dépôt GitHub et déploiement GitHub Pages" class="img-fluid rounded border">
+            <p class="small text-muted mt-1"><em>Figure 2 : Gestion des fichiers sources et déploiement continu via GitHub Pages.</em></p>
+        </div>
+        <div class="col-md-4 mb-3">
+            <img src="SAE_Se_Présenter3.png" alt="Rendu final de la page d'accueil du site" class="img-fluid rounded border">
+            <p class="small text-muted mt-1"><em>Figure 3 : Rendu final de la page d'accueil responsive dans le navigateur.</em></p>
+        </div>
+    </div>
+</div>
+
             </section>
             
         
